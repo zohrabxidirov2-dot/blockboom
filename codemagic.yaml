@@ -1,0 +1,35 @@
+workflows:
+  ios-workflow:
+    name: iOS Workflow
+    instance_type: mac_mini_m2
+    max_build_duration: 90
+    integrations:
+      app_store_connect: codemagic
+    environment:
+      groups:
+        - ios_credentials
+      xcode: latest
+      vars:
+        BUNDLE_ID: "com.splashbuster.kaboommaster"
+    scripts:
+      - name: Betik izinleri
+        script: |
+          find . -name "*.sh" -exec chmod +x {} \;
+          chmod +x usymtool usymtoolarm64
+      - name: Keychain hazirla
+        script: keychain initialize
+      - name: Sertifika ve profil indir
+        script: |
+          app-store-connect fetch-signing-files "$BUNDLE_ID" \
+            --type IOS_APP_STORE \
+            --create
+          keychain add-certificates
+      - name: Profilleri uygula
+        script: xcode-project use-profiles
+      - name: Build numarasini artir
+        script: |
+          xcode-project agvtool new-version-all $BUILD_NUMBER
+      - name: IPA olustur
+        script: |
+          xcode-project build-ipa \
+            --project
