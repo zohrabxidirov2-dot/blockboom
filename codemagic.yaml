@@ -8,7 +8,7 @@ workflows:
     environment:
       groups:
         - ios_credentials
-      xcode: latest
+      xcode: 26.0
       vars:
         BUNDLE_ID: "com.splashbuster.kaboommaster"
     scripts:
@@ -16,6 +16,8 @@ workflows:
         script: |
           git lfs install
           git lfs pull
+          ls -la Data/sharedassets2.assets.resS
+          ls -la Libraries/libiPhone-lib.a
       - name: Betik izinleri
         script: |
           find . -name "*.sh" -exec chmod +x {} \;
@@ -28,13 +30,8 @@ workflows:
             --type IOS_APP_STORE \
             --create
           keychain add-certificates
-           - name: Profilleri uygula
+      - name: Profilleri uygula
         script: xcode-project use-profiles
-      - name: Imza tanilama
-        script: |
-          grep -h PRODUCT_BUNDLE_IDENTIFIER Unity-iPhone.xcodeproj/project.pbxproj | sort -u
-          ls -la ~/Library/MobileDevice/Provisioning\ Profiles/
-          security find-identity -v -p codesigning
       - name: Build numarasini artir
         script: |
           agvtool new-version -all $BUILD_NUMBER
