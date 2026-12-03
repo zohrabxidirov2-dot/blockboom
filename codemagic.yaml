@@ -1,4 +1,3 @@
-
 workflows:
   ios-workflow:
     name: iOS Workflow
@@ -28,33 +27,35 @@ workflows:
             echo "PrivacyInfo.xcprivacy olusturuldu"
           fi
           ls -la UnityFramework | grep -i privacy || true
-
-          for SB in LaunchScreen-iPhone.storyboard LaunchScreen-iPad.storyboard; do
-            if [ ! -f "$SB" ]; then
-              cat << 'EOF' > "$SB"
-          <?xml version="1.0" encoding="UTF-8"?>
-          <document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
-              <device id="retina6_12" orientation="portrait" appearance="light"/>
-              <dependencies>
-                  <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
-                  <capability name="Safe area layout guides" minToolsVersion="9.0"/>
-                  <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
-              </dependencies>
-              <scenes>
-                  <scene sceneID="EHf-IW-A2E">
-                      <objects>
-                          <viewController id="01J-lp-oVM" sceneMemberID="viewController">
-                              <view key="view" contentMode="scaleToFill" id="Ze5-6b-2t3">
-                                  <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
-                                  <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                                  <viewLayoutGuide key="safeArea" id="Bcu-3y-fUS"/>
-                                  <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                              </view>
-                          </viewController>
-                          <placeholder placeholderIdentifier="IBFirstResponder" id="iYj-Kq-Ea1" userLabel="First Responder" sceneMemberID="firstResponder"/>
-                      </objects>
-                      <point key="canvasLocation" x="53" y="375"/>
-                  </scene>
-              </scenes>
-          </document>
-          EOF
+          ls | grep -i launchscreen || echo "UYARI: LaunchScreen storyboard dosyalari yok"
+      - name: Bundle ID degistir
+        script: |
+          find . -name "*.plist" -exec sed -i '' 's/com.ahobitgames.kaboommaster/com.splashbuster.kaboommaster/g' {} +
+          find . -name "project.pbxproj" -exec sed -i '' 's/com.ahobitgames.kaboommaster/com.splashbuster.kaboommaster/g' {} +
+          grep -h PRODUCT_BUNDLE_IDENTIFIER Unity-iPhone.xcodeproj/project.pbxproj | sort -u
+      - name: Keychain hazirla
+        script: keychain initialize
+      - name: Sertifika ve profil indir
+        script: |
+          app-store-connect fetch-signing-files "$BUNDLE_ID" \
+            --type IOS_APP_STORE \
+            --create
+          keychain add-certificates
+      - name: Profilleri uygula
+        script: xcode-project use-profiles
+      - name: Build numarasini artir
+        script: |
+          agvtool new-version -all $((BUILD_NUMBER + 100))
+      - name: IPA olustur
+        script: |
+          xcode-project build-ipa --project "Unity-iPhone.xcodeproj" --scheme "Unity-iPhone" 2>&1 | tee build.log
+          STATUS=${PIPESTATUS[0]}
+          echo "=== HATALAR ==="
+          grep -n "error:" build.log | head -20
+          exit $STATUS
+    artifacts:
+      - build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
