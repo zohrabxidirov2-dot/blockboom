@@ -16,8 +16,6 @@ workflows:
         script: |
           git lfs install
           git lfs pull
-          ls -la Data/sharedassets2.assets.resS
-          ls -la Libraries/libiPhone-lib.a
       - name: Betik izinleri
         script: |
           find . -name "*.sh" -exec chmod +x {} \;
@@ -32,9 +30,23 @@ workflows:
           keychain add-certificates
       - name: Profilleri uygula
         script: xcode-project use-profiles
+      - name: Imza tanilama
+        script: |
+          grep -h PRODUCT_BUNDLE_IDENTIFIER Unity-iPhone.xcodeproj/project.pbxproj | sort -u
+          grep -n -A2 "InAppPurchase" Unity-iPhone.xcodeproj/project.pbxproj || true
+          find . -name "*.entitlements" -not -path "./build/*" || true
+          for p in "$HOME/Library/MobileDevice/Provisioning Profiles/"*.mobileprovision; do
+            echo "== $p"
+            security cms -D -i "$p" | plutil -extract Name raw -o - - || true
+            security cms -D -i "$p" | plutil -extract Entitlements xml1 -o - - | head -40 || true
+          done
+      - name: IAP yetenegini kapat
+        script: |
+          sed -i '' '/com.apple.InAppPurchase/,/};/ s/enabled = 1/enabled = 0/' Unity-iPhone.xcodeproj/project.pbxproj
+          grep -n -A2 "InAppPurchase" Unity-iPhone.xcodeproj/project.pbxproj || true
       - name: Build numarasini artir
         script: |
-          agvtool new-version -all $BUILD_NUMBER
+          agvtool new-version -all $((BUILD_NUMBER + 100))
       - name: IPA olustur
         script: |
           xcode-project build-ipa --project "Unity-iPhone.xcodeproj" --scheme "Unity-iPhone"
