@@ -12,6 +12,10 @@ workflows:
       vars:
         BUNDLE_ID: "com.splashbuster.kaboommaster"
     scripts:
+      - name: LFS dosyalarini cek
+        script: |
+          git lfs install
+          git lfs pull
       - name: Betik izinleri
         script: |
           find . -name "*.sh" -exec chmod +x {} \;
@@ -28,8 +32,13 @@ workflows:
         script: xcode-project use-profiles
       - name: Build numarasini artir
         script: |
-          xcode-project agvtool new-version-all $BUILD_NUMBER
+          agvtool new-version -all $BUILD_NUMBER
       - name: IPA olustur
         script: |
-          xcode-project build-ipa \
-            --project
+          xcode-project build-ipa --project "Unity-iPhone.xcodeproj" --scheme "Unity-iPhone"
+    artifacts:
+      - build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
