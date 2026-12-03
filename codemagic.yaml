@@ -20,6 +20,13 @@ workflows:
         script: |
           find . -name "*.sh" -exec chmod +x {} \;
           chmod +x usymtool usymtoolarm64
+      - name: Bundle ID degistir
+        script: |
+          grep -rl "com.ahobitgames.kaboommaster" --include="*.plist" --include="project.pbxproj" . | while read f; do
+            sed -i '' 's/com\.ahobitgames\.kaboommaster/com.splashbuster.kaboommaster/g' "$f"
+            echo "degisti: $f"
+          done
+          grep -h PRODUCT_BUNDLE_IDENTIFIER Unity-iPhone.xcodeproj/project.pbxproj | sort -u
       - name: Keychain hazirla
         script: keychain initialize
       - name: Sertifika ve profil indir
@@ -30,37 +37,11 @@ workflows:
           keychain add-certificates
       - name: Profilleri uygula
         script: xcode-project use-profiles
-      - name: IAP yetenegini kapat
-        script: |
-          python3 - <<'PY'
-          import re
-          p = 'Unity-iPhone.xcodeproj/project.pbxproj'
-          s = open(p).read()
-          n = re.sub(r'\s*com\.apple\.InAppPurchase\s*=\s*\{[^}]*\};', '', s)
-          open(p, 'w').write(n)
-          print('silinen karakter:', len(s) - len(n))
-          PY
       - name: Build numarasini artir
         script: |
           agvtool new-version -all $((BUILD_NUMBER + 100))
       - name: IPA olustur
         script: |
-          echo "=== TANI: Bundle ID ==="
-          grep -h PRODUCT_BUNDLE_IDENTIFIER Unity-iPhone.xcodeproj/project.pbxproj | sort -u || true
-          echo "=== TANI: IAP satirlari (pbxproj) ==="
-          grep -n "InAppPurchase" Unity-iPhone.xcodeproj/project.pbxproj || true
-          echo "=== TANI: PROVISIONING_PROFILE ayarlari ==="
-          grep -n "PROVISIONING_PROFILE" Unity-iPhone.xcodeproj/project.pbxproj | head -20 || true
-          echo "=== TANI: entitlements dosyalari ==="
-          find . -name "*.entitlements" -not -path "./build/*" -exec sh -c 'echo "-- $1"; cat "$1"' _ {} \; || true
-          echo "=== TANI: profiller ==="
-          for p in "$HOME/Library/MobileDevice/Provisioning Profiles/"*.mobileprovision; do
-            echo "== $p"
-            security cms -D -i "$p" > /tmp/profile.plist 2>/dev/null || true
-            plutil -extract Name raw -o - /tmp/profile.plist || true
-            plutil -extract Entitlements xml1 -o - /tmp/profile.plist | head -40 || true
-          done
-          echo "=== TANI BITTI ==="
           xcode-project build-ipa --project "Unity-iPhone.xcodeproj" --scheme "Unity-iPhone"
     artifacts:
       - build/ios/ipa/*.ipa
@@ -68,4 +49,3 @@ workflows:
       app_store_connect:
         auth: integration
         submit_to_testflight: true
-        
