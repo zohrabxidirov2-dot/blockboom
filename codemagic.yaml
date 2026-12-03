@@ -42,8 +42,14 @@ workflows:
           done
       - name: IAP yetenegini kapat
         script: |
-          sed -i '' '/com.apple.InAppPurchase/,/};/ s/enabled = 1/enabled = 0/' Unity-iPhone.xcodeproj/project.pbxproj
-          grep -n -A2 "InAppPurchase" Unity-iPhone.xcodeproj/project.pbxproj || true
+          python3 - <<'PY'
+          import re
+          p = 'Unity-iPhone.xcodeproj/project.pbxproj'
+          s = open(p).read()
+          n = re.sub(r'\s*com\.apple\.InAppPurchase\s*=\s*\{[^}]*\};', '', s)
+          open(p, 'w').write(n)
+          print('silinen karakter:', len(s) - len(n))
+          PY
       - name: Build numarasini artir
         script: |
           agvtool new-version -all $((BUILD_NUMBER + 100))
