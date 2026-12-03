@@ -28,8 +28,13 @@ workflows:
             --type IOS_APP_STORE \
             --create
           keychain add-certificates
-      - name: Profilleri uygula
+           - name: Profilleri uygula
         script: xcode-project use-profiles
+      - name: Imza tanilama
+        script: |
+          grep -h PRODUCT_BUNDLE_IDENTIFIER Unity-iPhone.xcodeproj/project.pbxproj | sort -u
+          ls -la ~/Library/MobileDevice/Provisioning\ Profiles/
+          security find-identity -v -p codesigning
       - name: Build numarasini artir
         script: |
           agvtool new-version -all $BUILD_NUMBER
