@@ -32,28 +32,4 @@ workflows:
         script: |
           grep -rl "com.ahobitgames.kaboommaster" --include="*.plist" --include="project.pbxproj" . | while read f; do
             sed -i '' 's/com\.ahobitgames\.kaboommaster/com.splashbuster.kaboommaster/g' "$f"
-            echo "degisti: $f"
-          done
-          grep -h PRODUCT_BUNDLE_IDENTIFIER Unity-iPhone.xcodeproj/project.pbxproj | sort -u
-      - name: Keychain hazirla
-        script: keychain initialize
-      - name: Sertifika ve profil indir
-        script: |
-          app-store-connect fetch-signing-files "$BUNDLE_ID" \
-            --type IOS_APP_STORE \
-            --create
-          keychain add-certificates
-      - name: Profilleri uygula
-        script: xcode-project use-profiles
-      - name: Build numarasini artir
-        script: |
-          agvtool new-version -all $((BUILD_NUMBER + 100))
-      - name: IPA olustur
-        script: |
-          xcode-project build-ipa --project "Unity-iPhone.xcodeproj" --scheme "Unity-iPhone"
-    artifacts:
-      - build/ios/ipa/*.ipa
-    publishing:
-      app_store_connect:
-        auth: integration
-        submit_to_testflight: true
+            echo "degisti:
