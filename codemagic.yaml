@@ -20,6 +20,14 @@ workflows:
         script: |
           find . -name "*.sh" -exec chmod +x {} \;
           chmod +x usymtool usymtoolarm64
+      - name: Eksik dosyalari duzelt
+        script: |
+          if [ ! -f UnityFramework/PrivacyInfo.xcprivacy ] && [ -f UnityFramework/PrivacyInfo.xcprivacy.xml ]; then
+            cp UnityFramework/PrivacyInfo.xcprivacy.xml UnityFramework/PrivacyInfo.xcprivacy
+            echo "PrivacyInfo.xcprivacy olusturuldu"
+          fi
+          ls -la UnityFramework | grep -i privacy || true
+          ls | grep -i launchscreen || echo "UYARI: LaunchScreen storyboard dosyalari yok"
       - name: Bundle ID degistir
         script: |
           grep -rl "com.ahobitgames.kaboommaster" --include="*.plist" --include="project.pbxproj" . | while read f; do
