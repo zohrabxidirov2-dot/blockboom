@@ -11147,10 +11147,10 @@ static const int32_t s_InvokerIndices[3667] =
 };
 static const Il2CppTokenIndexMethodTuple s_reversePInvokeIndices[4] = 
 {
-	{ 0x06000046, 73,  (void**)&BurstCompilerHelper_IsBurstEnabled_m8F3C6D0129D14359B51860FBA51933C4FE92F131_RuntimeMethod_var, 0 },
-	{ 0x0600004A, 74,  (void**)&BurstCompilerHelper_IsBurstEnabledU24BurstManaged_mA8AC0F466A65425830296AA5E40F83C6721E39BA_RuntimeMethod_var, 0 },
-	{ 0x06000AC6, 65,  (void**)&X86_DoSetCSRTrampoline_mAD4DB2BFB00E514CED43990AD8CC823B3EBF666C_RuntimeMethod_var, 0 },
-	{ 0x06000AC7, 64,  (void**)&X86_DoGetCSRTrampoline_mFFBFD9D1618E08CBB4E263D811ED0782B31FA299_RuntimeMethod_var, 0 },
+	{ 0x06000046, 74,  (void**)&BurstCompilerHelper_IsBurstEnabled_m8F3C6D0129D14359B51860FBA51933C4FE92F131_RuntimeMethod_var, 0 },
+	{ 0x0600004A, 75,  (void**)&BurstCompilerHelper_IsBurstEnabledU24BurstManaged_mA8AC0F466A65425830296AA5E40F83C6721E39BA_RuntimeMethod_var, 0 },
+	{ 0x06000AC6, 66,  (void**)&X86_DoSetCSRTrampoline_mAD4DB2BFB00E514CED43990AD8CC823B3EBF666C_RuntimeMethod_var, 0 },
+	{ 0x06000AC7, 65,  (void**)&X86_DoGetCSRTrampoline_mFFBFD9D1618E08CBB4E263D811ED0782B31FA299_RuntimeMethod_var, 0 },
 };
 static const Il2CppTokenRangePair s_rgctxIndices[23] = 
 {

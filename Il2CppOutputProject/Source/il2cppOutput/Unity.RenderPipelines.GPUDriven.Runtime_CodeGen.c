@@ -3703,17 +3703,17 @@ static const int32_t s_InvokerIndices[985] =
 };
 static const Il2CppTokenIndexMethodTuple s_reversePInvokeIndices[11] = 
 {
-	{ 0x060000EA, 9,  (void**)&GPUResidentDrawerBurst_ClassifyMaterials_m43DC4EBD3D8ED20F074139A1E5CD4282D9D8CB47_RuntimeMethod_var, 0 },
-	{ 0x060000EB, 10,  (void**)&GPUResidentDrawerBurst_FindUnsupportedRenderers_m91237235505313C416243D59EC764C6E451B80AF_RuntimeMethod_var, 0 },
-	{ 0x060000EC, 11,  (void**)&GPUResidentDrawerBurst_GetMaterialsWithChangedPackedMaterial_m6F7AF3D85FC81D97DC1E59CBCF3E96939DCD6321_RuntimeMethod_var, 0 },
-	{ 0x06000165, 12,  (void**)&InstanceCullerBurst_SetupCullingJobInput_m48DA62BB1FCE439FD65DE65952C97249ECB28C56_RuntimeMethod_var, 0 },
-	{ 0x060001A8, 14,  (void**)&InstanceCullingBatcherBurst_RemoveDrawInstanceIndices_mCD31103C406E421E8E420A624BAE66CE0B58F140_RuntimeMethod_var, 0 },
-	{ 0x060001AC, 13,  (void**)&InstanceCullingBatcherBurst_CreateDrawBatches_m91F590BF4B89692450FF928A85457D0F66030D36_RuntimeMethod_var, 0 },
-	{ 0x060002D0, 17,  (void**)&InstanceDataSystemBurst_ReallocateInstances_mB9B0F10E03E02C42FE60BC704590464A3F84269C_RuntimeMethod_var, 0 },
-	{ 0x060002D1, 16,  (void**)&InstanceDataSystemBurst_FreeRendererGroupInstances_mAB0B6254240F739BE8CFF04547E6D3C57F0AB7DE_RuntimeMethod_var, 0 },
-	{ 0x060002D2, 15,  (void**)&InstanceDataSystemBurst_FreeInstances_m40A2076A7C0DE278135AD4A33911F95F2A94E630_RuntimeMethod_var, 0 },
-	{ 0x0600033A, 34,  (void**)&LODGroupDataPoolBurst_FreeLODGroupData_m270C7B641E8BB07D07720F30F5308E163B604480_RuntimeMethod_var, 0 },
-	{ 0x0600033B, 33,  (void**)&LODGroupDataPoolBurst_AllocateOrGetLODGroupDataInstances_m3D8E445BA0D2FB39A281FF07F0C591AD94EC3767_RuntimeMethod_var, 0 },
+	{ 0x060000EA, 10,  (void**)&GPUResidentDrawerBurst_ClassifyMaterials_m43DC4EBD3D8ED20F074139A1E5CD4282D9D8CB47_RuntimeMethod_var, 0 },
+	{ 0x060000EB, 11,  (void**)&GPUResidentDrawerBurst_FindUnsupportedRenderers_m91237235505313C416243D59EC764C6E451B80AF_RuntimeMethod_var, 0 },
+	{ 0x060000EC, 12,  (void**)&GPUResidentDrawerBurst_GetMaterialsWithChangedPackedMaterial_m6F7AF3D85FC81D97DC1E59CBCF3E96939DCD6321_RuntimeMethod_var, 0 },
+	{ 0x06000165, 13,  (void**)&InstanceCullerBurst_SetupCullingJobInput_m48DA62BB1FCE439FD65DE65952C97249ECB28C56_RuntimeMethod_var, 0 },
+	{ 0x060001A8, 15,  (void**)&InstanceCullingBatcherBurst_RemoveDrawInstanceIndices_mCD31103C406E421E8E420A624BAE66CE0B58F140_RuntimeMethod_var, 0 },
+	{ 0x060001AC, 14,  (void**)&InstanceCullingBatcherBurst_CreateDrawBatches_m91F590BF4B89692450FF928A85457D0F66030D36_RuntimeMethod_var, 0 },
+	{ 0x060002D0, 18,  (void**)&InstanceDataSystemBurst_ReallocateInstances_mB9B0F10E03E02C42FE60BC704590464A3F84269C_RuntimeMethod_var, 0 },
+	{ 0x060002D1, 17,  (void**)&InstanceDataSystemBurst_FreeRendererGroupInstances_mAB0B6254240F739BE8CFF04547E6D3C57F0AB7DE_RuntimeMethod_var, 0 },
+	{ 0x060002D2, 16,  (void**)&InstanceDataSystemBurst_FreeInstances_m40A2076A7C0DE278135AD4A33911F95F2A94E630_RuntimeMethod_var, 0 },
+	{ 0x0600033A, 35,  (void**)&LODGroupDataPoolBurst_FreeLODGroupData_m270C7B641E8BB07D07720F30F5308E163B604480_RuntimeMethod_var, 0 },
+	{ 0x0600033B, 34,  (void**)&LODGroupDataPoolBurst_AllocateOrGetLODGroupDataInstances_m3D8E445BA0D2FB39A281FF07F0C591AD94EC3767_RuntimeMethod_var, 0 },
 };
 static const Il2CppTokenRangePair s_rgctxIndices[7] = 
 {

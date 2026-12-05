@@ -17660,7 +17660,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tDF1FF540D7D2248A08580387A39717B7FB7A9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 103882
+// Method Definition Index: 103902
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebshopException_1__ctor_m9964BB6C6930439048034A7BFD1A226C76512783_gshared (WebshopException_1_t5B5A085F44D1ABE94989F89AF4C4A900AB196259* __this, String_t* ___0_message, RuntimeObject* ___1_innerError, const RuntimeMethod* method) 
 {
 	{
@@ -17683,7 +17683,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebshopException_1__ctor_m9964BB6C693043
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 103882
+// Method Definition Index: 103902
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebshopException_1__ctor_m5DA0460B485D8D36E0B8DFFBCF59256C90B1EFB9_gshared (WebshopException_1_tA070AE95C9824CFB813D308F8575A083D624F88A* __this, String_t* ___0_message, Il2CppFullySharedGenericAny ___1_innerError, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_t41134221B6EEF405D54A1E14431AA57B321F1A0B = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0));

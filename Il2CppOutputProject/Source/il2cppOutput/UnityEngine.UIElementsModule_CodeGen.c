@@ -35940,8 +35940,8 @@ static const int32_t s_InvokerIndices[11815] =
 };
 static const Il2CppTokenIndexMethodTuple s_reversePInvokeIndices[2] = 
 {
-	{ 0x06002B3B, 36,  (void**)&LayoutDelegates_InvokeMeasureFunction_m2116A3480F9DB31C9E890DD1DF19C206966B76DB_RuntimeMethod_var, 0 },
-	{ 0x06002B3C, 35,  (void**)&LayoutDelegates_InvokeBaselineFunction_m964C07F9F04D50B3D709ED835CAE6E5557FA9833_RuntimeMethod_var, 0 },
+	{ 0x06002B3B, 37,  (void**)&LayoutDelegates_InvokeMeasureFunction_m2116A3480F9DB31C9E890DD1DF19C206966B76DB_RuntimeMethod_var, 0 },
+	{ 0x06002B3C, 36,  (void**)&LayoutDelegates_InvokeBaselineFunction_m964C07F9F04D50B3D709ED835CAE6E5557FA9833_RuntimeMethod_var, 0 },
 };
 static const Il2CppTokenRangePair s_rgctxIndices[217] = 
 {

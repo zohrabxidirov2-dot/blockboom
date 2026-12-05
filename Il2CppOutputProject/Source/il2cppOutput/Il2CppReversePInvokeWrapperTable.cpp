@@ -130,6 +130,7 @@ struct IntPtr_t_StaticFields
 #pragma clang diagnostic pop
 #endif
 
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_AdsManager_OnATTAuthorizationFinished_m218D7D4512037688A46C422EEA0D49CA8928D6B1(int32_t ___0_status);
 extern "C" void DEFAULT_CALL ReversePInvokeWrapper_AppleFirebaseAnalyticsClient_OnSessionId_m1F6CBEDB411862536DA23760ABDDACB26E8CEEFA(char* ___0_sessionId, int8_t ___1_timedOut);
 extern "C" void DEFAULT_CALL ReversePInvokeWrapper_AppleStoreImpl_MessageCallback_mCFEEF3D94AE82B4C92430B1BC2DB7957FACA7375(intptr_t ___0_subjectPtr, intptr_t ___1_payloadPtr, int32_t ___2_entitlementStatus);
 extern "C" void DEFAULT_CALL ReversePInvokeWrapper_AppleStoreImpl_Sk1MessageCallback_m32512EC7EACD1989B2038BC1FF1EB9B48290A14B(char* ___0_subject, char* ___1_payload, char* ___2_receipt, char* ___3_transactionId, char* ___4_originalTransactionId, int32_t ___5_isRestored);
@@ -208,8 +209,9 @@ extern "C" int32_t CDECL ReversePInvokeWrapper_BurstCompilerHelper_IsBurstEnable
 
 
 IL2CPP_EXTERN_C const Il2CppMethodPointer g_ReversePInvokeWrapperPointers[];
-const Il2CppMethodPointer g_ReversePInvokeWrapperPointers[75] = 
+const Il2CppMethodPointer g_ReversePInvokeWrapperPointers[76] = 
 {
+	reinterpret_cast<Il2CppMethodPointer>(ReversePInvokeWrapper_AdsManager_OnATTAuthorizationFinished_m218D7D4512037688A46C422EEA0D49CA8928D6B1),
 	reinterpret_cast<Il2CppMethodPointer>(ReversePInvokeWrapper_AppleFirebaseAnalyticsClient_OnSessionId_m1F6CBEDB411862536DA23760ABDDACB26E8CEEFA),
 	reinterpret_cast<Il2CppMethodPointer>(ReversePInvokeWrapper_AppleStoreImpl_MessageCallback_mCFEEF3D94AE82B4C92430B1BC2DB7957FACA7375),
 	reinterpret_cast<Il2CppMethodPointer>(ReversePInvokeWrapper_AppleStoreImpl_Sk1MessageCallback_m32512EC7EACD1989B2038BC1FF1EB9B48290A14B),

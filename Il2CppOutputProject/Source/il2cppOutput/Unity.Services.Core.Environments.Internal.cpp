@@ -203,7 +203,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109192
+// Method Definition Index: 109212
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t379F8CB0BC055557B21239B0C9FEC724B8F8207B UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m28ADD3297E36E20CFA2FF88B9A640190C3513725 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -237,7 +237,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t379F8CB0BC055557B21239B0C9FEC
 		return L_6;
 	}
 }
-// Method Definition Index: 109193
+// Method Definition Index: 109213
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mA8CBD17ADAABE68100007A0280C963CC5B772649 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t5E61D589492702261BDF96860FF3F40CC19697A0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -323,7 +323,7 @@ IL2CPP_EXTERN_C void MonoScriptData_t379F8CB0BC055557B21239B0C9FEC724B8F8207B_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109194
+// Method Definition Index: 109214
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Environments_get_Current_m672842AC5C842317A6EE2D4EBE3AEDAE201D141C (Environments_tC4B2F50A927F4B9798E0EA1415765D81DC7C0A00* __this, const RuntimeMethod* method) 
 {
 	{
@@ -332,7 +332,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Environments_get_Current_m672842AC5
 		return L_0;
 	}
 }
-// Method Definition Index: 109195
+// Method Definition Index: 109215
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Environments_set_Current_mF2F9146800431DE9BBE5F95E94919DF01477BB84 (Environments_tC4B2F50A927F4B9798E0EA1415765D81DC7C0A00* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -344,7 +344,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Environments_set_Current_mF2F9146800431D
 		return;
 	}
 }
-// Method Definition Index: 109196
+// Method Definition Index: 109216
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Environments__ctor_m907828E3A910416469C90CF39C6D863F6C0B5A6B (Environments_tC4B2F50A927F4B9798E0EA1415765D81DC7C0A00* __this, const RuntimeMethod* method) 
 {
 	{

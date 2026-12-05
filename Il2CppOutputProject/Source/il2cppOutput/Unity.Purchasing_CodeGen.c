@@ -7481,7 +7481,7 @@ static const int32_t s_InvokerIndices[2625] =
 };
 static const Il2CppTokenIndexMethodTuple s_reversePInvokeIndices[1] = 
 {
-	{ 0x0600079B, 0,  (void**)&AppleFirebaseAnalyticsClient_OnSessionId_m1F6CBEDB411862536DA23760ABDDACB26E8CEEFA_RuntimeMethod_var, 0 },
+	{ 0x0600079B, 1,  (void**)&AppleFirebaseAnalyticsClient_OnSessionId_m1F6CBEDB411862536DA23760ABDDACB26E8CEEFA_RuntimeMethod_var, 0 },
 };
 static const Il2CppTokenRangePair s_rgctxIndices[18] = 
 {

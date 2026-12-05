@@ -408,7 +408,7 @@ IL2CPP_EXTERN_C void DEFAULT_CALL unityPurchasingPresentCodeRedemptionSheet();
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 108834
+// Method Definition Index: 108854
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t1DC035CD21664DAF43CD35AD589A5DC5E25D98EA UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m7C63514E8ABB5B4D41F0C535CE5CCC9440C91CFD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -442,7 +442,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t1DC035CD21664DAF43CD35AD589A5
 		return L_6;
 	}
 }
-// Method Definition Index: 108835
+// Method Definition Index: 108855
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mDD3D69D97C5D102F7138C89AA6BC46AA2CE7F379 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tEE1ED71E8352EC973C3BA1CDA55F203DBFCF6D37* __this, const RuntimeMethod* method) 
 {
 	{
@@ -528,7 +528,7 @@ IL2CPP_EXTERN_C void MonoScriptData_t1DC035CD21664DAF43CD35AD589A5DC5E25D98EA_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 108836
+// Method Definition Index: 108856
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_SetNativeCallback_m48C165929A4DFD0ABC5015941D3F46A68F46474D (UnityPurchasingCallback_t3C1333A45134D9A999AB29AEEBF05883A9A707F3* ___0_callbackDelegate, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (Il2CppMethodPointer);
@@ -539,7 +539,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_SetNati
 	reinterpret_cast<PInvokeFunc>(unityPurchasing_SetNativeCallback)(____0_callbackDelegate_marshaled);
 
 }
-// Method Definition Index: 108837
+// Method Definition Index: 108857
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_AddTransactionObserver_mF6FD8433EC4FAB82F25CBD213B03E32462B668D8 (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -547,7 +547,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_AddTran
 	reinterpret_cast<PInvokeFunc>(unityPurchasing_AddTransactionObserver)();
 
 }
-// Method Definition Index: 108838
+// Method Definition Index: 108858
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_FetchProducts_m394B980FD20D9985D4747CE1C0847793A28CF4B7 (String_t* ___0_json, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*);
@@ -561,7 +561,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_FetchPr
 	____0_json_marshaled = NULL;
 
 }
-// Method Definition Index: 108839
+// Method Definition Index: 108859
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_PurchaseProduct_m8E42AD9B736138448AC2C9AB53179E6C007CA214 (String_t* ___0_productJson, String_t* ___1_optionsJson, StorefrontChangeCallback_tFF0E50758B09B379FFAD47874880E4CEC6AFB570* ___2_storefrontCallbackDelegate, String_t* ___3_impressionId, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*, char*, Il2CppMethodPointer, char*);
@@ -590,7 +590,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_Purchas
 	____3_impressionId_marshaled = NULL;
 
 }
-// Method Definition Index: 108840
+// Method Definition Index: 108860
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t iOSStoreBindings_unityPurchasing_FetchAppReceipt_mD2F9C5650B0A670C22FB4CD71A52D5AAE46C2ACF (const RuntimeMethod* method) 
 {
 	typedef intptr_t (DEFAULT_CALL *PInvokeFunc) ();
@@ -599,7 +599,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t iOSStoreBindings_unityPurchasing_Fet
 
 	return returnValue;
 }
-// Method Definition Index: 108841
+// Method Definition Index: 108861
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_DeallocateMemory_m038C009D4E37DF441F6E99D723C125A08DD3B168 (intptr_t ___0_pointer, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (intptr_t);
@@ -607,7 +607,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_Dealloc
 	reinterpret_cast<PInvokeFunc>(unityPurchasing_DeallocateMemory)(___0_pointer);
 
 }
-// Method Definition Index: 108842
+// Method Definition Index: 108862
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_externalPurchase_CheckEligibility_mD3C5DED105B343DEEA3D2518C6985884621571A5 (ExternalPurchaseCallback_tFD91291B1046ACF14B01058D1143857F58FFA112* ___0_callback, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (Il2CppMethodPointer);
@@ -618,7 +618,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_externalPurchase_CheckE
 	reinterpret_cast<PInvokeFunc>(externalPurchase_CheckEligibility)(____0_callback_marshaled);
 
 }
-// Method Definition Index: 108843
+// Method Definition Index: 108863
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_externalPurchase_FetchToken_m34B670FBD31687AD3AC173D5C3C85AE47245DCF7 (String_t* ___0_tokenType, ExternalPurchaseCallback_tFD91291B1046ACF14B01058D1143857F58FFA112* ___1_callback, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*, Il2CppMethodPointer);
@@ -635,7 +635,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_externalPurchase_FetchT
 	____0_tokenType_marshaled = NULL;
 
 }
-// Method Definition Index: 108844
+// Method Definition Index: 108864
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_externalPurchase_ShowNotice_m853386ACA76574B0AE38BCF0C5F6F4732DE36137 (String_t* ___0_noticeType, ExternalPurchaseCallback_tFD91291B1046ACF14B01058D1143857F58FFA112* ___1_callback, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*, Il2CppMethodPointer);
@@ -652,7 +652,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_externalPurchase_ShowNo
 	____0_noticeType_marshaled = NULL;
 
 }
-// Method Definition Index: 108845
+// Method Definition Index: 108865
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_externalPurchase_FetchStorefront_m1701E53C19DCDB4620250B2F14F1EEF491EA7640 (ExternalPurchaseCallback_tFD91291B1046ACF14B01058D1143857F58FFA112* ___0_callback, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (Il2CppMethodPointer);
@@ -663,7 +663,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_externalPurchase_FetchS
 	reinterpret_cast<PInvokeFunc>(externalPurchase_FetchStorefront)(____0_callback_marshaled);
 
 }
-// Method Definition Index: 108846
+// Method Definition Index: 108866
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool iOSStoreBindings_unityPurchasing_IsSceneFrontmost_m0D3E572CABA8D80AED2A5EDD90555E205476847A (const RuntimeMethod* method) 
 {
 	typedef int8_t (DEFAULT_CALL *PInvokeFunc) ();
@@ -672,7 +672,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool iOSStoreBindings_unityPurchasing_IsScene
 
 	return static_cast<bool>(returnValue);
 }
-// Method Definition Index: 108847
+// Method Definition Index: 108867
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_SetSceneBecameFrontmostCallback_m22E27C65F13A546AB0E923A8A32A878296C50C55 (SceneBecameFrontmostCallback_t0746EA7E850C8DA37D69AB057888D0ACDC68ED9D* ___0_callback, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (Il2CppMethodPointer);
@@ -683,7 +683,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_SetScen
 	reinterpret_cast<PInvokeFunc>(unityPurchasing_SetSceneBecameFrontmostCallback)(____0_callback_marshaled);
 
 }
-// Method Definition Index: 108848
+// Method Definition Index: 108868
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_FetchPurchases_mAFFB0F84632511BB45B80DF162D37B8ABFD00253 (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -691,7 +691,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_FetchPu
 	reinterpret_cast<PInvokeFunc>(unityPurchasing_FetchPurchases)();
 
 }
-// Method Definition Index: 108849
+// Method Definition Index: 108869
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* iOSStoreBindings_unityPurchasing_FetchTransactionForProductId_mEC70476780D546F60C02C2280CBF7870844163CF (String_t* ___0_productId, const RuntimeMethod* method) 
 {
 	typedef char* (DEFAULT_CALL *PInvokeFunc) (char*);
@@ -712,7 +712,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* iOSStoreBindings_unityPurchasing_Fe
 
 	return _returnValue_unmarshaled;
 }
-// Method Definition Index: 108850
+// Method Definition Index: 108870
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_FinishTransaction_mAC15FECCFE5690F2A2564C384DA071509930D7E1 (String_t* ___0_transactionId, bool ___1_logFinishTransaction, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*, int32_t);
@@ -726,7 +726,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_FinishT
 	____0_transactionId_marshaled = NULL;
 
 }
-// Method Definition Index: 108851
+// Method Definition Index: 108871
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_checkEntitlement_mACCA1B8E37CDCD041FD49B766370B154CDA079CF (String_t* ___0_productId, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*);
@@ -740,7 +740,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_checkEn
 	____0_productId_marshaled = NULL;
 
 }
-// Method Definition Index: 108852
+// Method Definition Index: 108872
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_RestoreTransactions_m60FC0081733E7854F3439028D79C8AC3CF5B1BAF (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -748,7 +748,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_Restore
 	reinterpret_cast<PInvokeFunc>(unityPurchasing_RestoreTransactions)();
 
 }
-// Method Definition Index: 108853
+// Method Definition Index: 108873
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool iOSStoreBindings_unityPurchasing_CanMakePayments_mE673EACFA6FB9457CDDFF1536E883CCF164777BC (const RuntimeMethod* method) 
 {
 	typedef int8_t (DEFAULT_CALL *PInvokeFunc) ();
@@ -757,7 +757,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool iOSStoreBindings_unityPurchasing_CanMake
 
 	return static_cast<bool>(returnValue);
 }
-// Method Definition Index: 108854
+// Method Definition Index: 108874
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_FetchStorePromotionOrder_m9744B2F56521360CB2953A834C985F9EA3B8C4C9 (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -765,7 +765,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_FetchSt
 	reinterpret_cast<PInvokeFunc>(unityPurchasing_FetchStorePromotionOrder)();
 
 }
-// Method Definition Index: 108855
+// Method Definition Index: 108875
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_UpdateStorePromotionOrder_m0A8E46E7369153C2949C3BC0D3E01E143F7617D0 (String_t* ___0_json, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*);
@@ -779,7 +779,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_UpdateS
 	____0_json_marshaled = NULL;
 
 }
-// Method Definition Index: 108856
+// Method Definition Index: 108876
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_FetchStorePromotionVisibility_mA2321D47DE402E732410060A5CBE0F14466623CC (String_t* ___0_productId, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*);
@@ -793,7 +793,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_FetchSt
 	____0_productId_marshaled = NULL;
 
 }
-// Method Definition Index: 108857
+// Method Definition Index: 108877
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_UpdateStorePromotionVisibility_m26953D212D7E97BCE04686869D2FF3A1F55B559F (String_t* ___0_productId, String_t* ___1_visibility, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*, char*);
@@ -813,7 +813,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_UpdateS
 	____1_visibility_marshaled = NULL;
 
 }
-// Method Definition Index: 108858
+// Method Definition Index: 108878
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_InterceptPromotionalPurchases_mEFD2433F7E5D3F29B6C5BDF94FC1CE33F105CDF1 (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -821,7 +821,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_Interce
 	reinterpret_cast<PInvokeFunc>(unityPurchasing_InterceptPromotionalPurchases)();
 
 }
-// Method Definition Index: 108859
+// Method Definition Index: 108879
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_ContinuePromotionalPurchases_m2C8490DFD8E8FDE4295095CF3DDA27FBC16A6600 (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -829,7 +829,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_Continu
 	reinterpret_cast<PInvokeFunc>(unityPurchasing_ContinuePromotionalPurchases)();
 
 }
-// Method Definition Index: 108860
+// Method Definition Index: 108880
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_PresentCodeRedemptionSheet_m739E24429031D74599D6FE709878355EA7B7772A (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -837,7 +837,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_Present
 	reinterpret_cast<PInvokeFunc>(unityPurchasing_PresentCodeRedemptionSheet)();
 
 }
-// Method Definition Index: 108861
+// Method Definition Index: 108881
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_FetchStorefront_mAE6E51610388F6CE9B6D5CE39C8B1CE5B5E79819 (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -845,7 +845,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_FetchSt
 	reinterpret_cast<PInvokeFunc>(unityPurchasing_FetchStorefront)();
 
 }
-// Method Definition Index: 108862
+// Method Definition Index: 108882
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t iOSStoreBindings_unityPurchasing_FetchAdvertisingIdentifier_m1087AA23B97D994AC087F4E9932276AC5BF4C157 (const RuntimeMethod* method) 
 {
 	typedef intptr_t (DEFAULT_CALL *PInvokeFunc) ();
@@ -854,7 +854,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t iOSStoreBindings_unityPurchasing_Fet
 
 	return returnValue;
 }
-// Method Definition Index: 108863
+// Method Definition Index: 108883
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t iOSStoreBindings_unityPurchasing_FetchVendorIdentifier_m58DD9BFF3C42F86930755B14776D62BC6712DBD5 (const RuntimeMethod* method) 
 {
 	typedef intptr_t (DEFAULT_CALL *PInvokeFunc) ();
@@ -863,7 +863,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t iOSStoreBindings_unityPurchasing_Fet
 
 	return returnValue;
 }
-// Method Definition Index: 108864
+// Method Definition Index: 108884
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t iOSStoreBindings_unityPurchasing_FetchNativeDeviceInfo_m9D6DEE8CDFA1B0FD1A6E657A3ED1E6066D3E9C3F (const RuntimeMethod* method) 
 {
 	typedef intptr_t (DEFAULT_CALL *PInvokeFunc) ();
@@ -872,7 +872,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t iOSStoreBindings_unityPurchasing_Fet
 
 	return returnValue;
 }
-// Method Definition Index: 108865
+// Method Definition Index: 108885
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_RefreshAppReceipt_m06EF637EEE6B826AF51011D6F89E675AD09F7009 (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -880,7 +880,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_Refresh
 	reinterpret_cast<PInvokeFunc>(unityPurchasing_RefreshAppReceipt)();
 
 }
-// Method Definition Index: 108866
+// Method Definition Index: 108886
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_TransactionObserved_m7320C9D07EA17F4B3FF6C10BD8A4AE71D38C67E6 (String_t* ___0_transactionId, String_t* ___1_productId, String_t* ___2_productJsonRepresentation, double ___3_transactionUnixTime, String_t* ___4_transactionJsonRepresentation, String_t* ___5_signatureJws, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*, char*, char*, double, char*, char*);
@@ -918,7 +918,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasing_Transac
 	____5_signatureJws_marshaled = NULL;
 
 }
-// Method Definition Index: 108867
+// Method Definition Index: 108887
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingRetrieveProducts_m569FA8ED1CFF3DAE74ADA34F4E888AA2A7E8B9C9 (String_t* ___0_json, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*);
@@ -932,7 +932,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingRetrieve
 	____0_json_marshaled = NULL;
 
 }
-// Method Definition Index: 108868
+// Method Definition Index: 108888
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingPurchase_m061AAA8359F45793EEFE6CDA0F37B1D1F1FFACBE (String_t* ___0_json, String_t* ___1_developerPayload, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*, char*);
@@ -952,7 +952,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingPurchase
 	____1_developerPayload_marshaled = NULL;
 
 }
-// Method Definition Index: 108869
+// Method Definition Index: 108889
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingFinishTransaction_mF42DE47794FABA772F61E9F08F52CEE0F6826579 (String_t* ___0_productJSON, String_t* ___1_transactionId, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*, char*);
@@ -972,7 +972,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingFinishTr
 	____1_transactionId_marshaled = NULL;
 
 }
-// Method Definition Index: 108870
+// Method Definition Index: 108890
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingRestoreTransactions_mB4244B80E93554DCA2F652D286E22BB6ADF57AE7 (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -980,7 +980,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingRestoreT
 	reinterpret_cast<PInvokeFunc>(unityPurchasingRestoreTransactions)();
 
 }
-// Method Definition Index: 108871
+// Method Definition Index: 108891
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingRefreshAppReceipt_m408A0596D923F8232A6BFC6CDD2C0C6D01FD184B (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -988,7 +988,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingRefreshA
 	reinterpret_cast<PInvokeFunc>(unityPurchasingRefreshAppReceipt)();
 
 }
-// Method Definition Index: 108872
+// Method Definition Index: 108892
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingAddTransactionObserver_m22F6BE6D987DF0AE7C810874A42DB3CFA19E631F (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -996,7 +996,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingAddTrans
 	reinterpret_cast<PInvokeFunc>(unityPurchasingAddTransactionObserver)();
 
 }
-// Method Definition Index: 108873
+// Method Definition Index: 108893
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingSetApplicationUsername_m835746E8BA98581B7AC00A138BFF91BA8AEE6AEA (String_t* ___0_username, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*);
@@ -1010,7 +1010,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingSetAppli
 	____0_username_marshaled = NULL;
 
 }
-// Method Definition Index: 108874
+// Method Definition Index: 108894
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_setUnityPurchasingCallback_mD8A84057171C60A686615EC195696CC7A107EE00 (Sk1UnityPurchasingCallback_tEC9C8BA3D2964FE0F1357290A497D94F0C2ABF98* ___0_AsyncCallback, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (Il2CppMethodPointer);
@@ -1021,7 +1021,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_setUnityPurchasingCallb
 	reinterpret_cast<PInvokeFunc>(setUnityPurchasingCallback)(____0_AsyncCallback_marshaled);
 
 }
-// Method Definition Index: 108875
+// Method Definition Index: 108895
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* iOSStoreBindings_getUnityPurchasingAppReceipt_m80E86D75077BBE8B08625A5DF7E11EA9C3F4A9A6 (const RuntimeMethod* method) 
 {
 	typedef char* (DEFAULT_CALL *PInvokeFunc) ();
@@ -1036,7 +1036,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* iOSStoreBindings_getUnityPurchasing
 
 	return _returnValue_unmarshaled;
 }
-// Method Definition Index: 108876
+// Method Definition Index: 108896
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* iOSStoreBindings_getUnityPurchasingTransactionReceiptForProductId_mE9E2459F664FBA143AE66D09204B5185F12AB224 (String_t* ___0_productId, const RuntimeMethod* method) 
 {
 	typedef char* (DEFAULT_CALL *PInvokeFunc) (char*);
@@ -1057,7 +1057,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* iOSStoreBindings_getUnityPurchasing
 
 	return _returnValue_unmarshaled;
 }
-// Method Definition Index: 108877
+// Method Definition Index: 108897
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool iOSStoreBindings_getUnityPurchasingCanMakePayments_mDB14FA65BAD5B8882A9756A1747CF20684E1591C (const RuntimeMethod* method) 
 {
 	typedef int8_t (DEFAULT_CALL *PInvokeFunc) ();
@@ -1066,7 +1066,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool iOSStoreBindings_getUnityPurchasingCanMa
 
 	return static_cast<bool>(returnValue);
 }
-// Method Definition Index: 108878
+// Method Definition Index: 108898
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_setSimulateAskToBuy_m4DB1EBD4D9A810ECFFDD09A1149529A32CE1E993 (bool ___0_enabled, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (int32_t);
@@ -1074,7 +1074,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_setSimulateAskToBuy_m4D
 	reinterpret_cast<PInvokeFunc>(setSimulateAskToBuy)(static_cast<int32_t>(___0_enabled));
 
 }
-// Method Definition Index: 108879
+// Method Definition Index: 108899
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool iOSStoreBindings_getSimulateAskToBuy_m735428B17A5987233D12E024C3572695FA808940 (const RuntimeMethod* method) 
 {
 	typedef int8_t (DEFAULT_CALL *PInvokeFunc) ();
@@ -1083,7 +1083,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool iOSStoreBindings_getSimulateAskToBuy_m73
 
 	return static_cast<bool>(returnValue);
 }
-// Method Definition Index: 108880
+// Method Definition Index: 108900
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingFetchStorePromotionOrder_mB13E3280E1A97F7B78F08CAFC7934FA1676FA310 (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -1091,7 +1091,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingFetchSto
 	reinterpret_cast<PInvokeFunc>(unityPurchasingFetchStorePromotionOrder)();
 
 }
-// Method Definition Index: 108881
+// Method Definition Index: 108901
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingUpdateStorePromotionOrder_m9F9A96BEB878129C3182AF58C130105577BB0D91 (String_t* ___0_json, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*);
@@ -1105,7 +1105,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingUpdateSt
 	____0_json_marshaled = NULL;
 
 }
-// Method Definition Index: 108882
+// Method Definition Index: 108902
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingFetchStorePromotionVisibility_m6E60C91B635720FBE7662740E99941F261252962 (String_t* ___0_productId, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*);
@@ -1119,7 +1119,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingFetchSto
 	____0_productId_marshaled = NULL;
 
 }
-// Method Definition Index: 108883
+// Method Definition Index: 108903
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingUpdateStorePromotionVisibility_m8A090EB0265EACB18C1F24FA3B1DF933A5E79AD4 (String_t* ___0_productId, String_t* ___1_visibility, const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) (char*, char*);
@@ -1139,7 +1139,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingUpdateSt
 	____1_visibility_marshaled = NULL;
 
 }
-// Method Definition Index: 108884
+// Method Definition Index: 108904
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingInterceptPromotionalPurchases_mFF9FC8FED58174DE0808EDD071451F2D38A4CF33 (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -1147,7 +1147,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingIntercep
 	reinterpret_cast<PInvokeFunc>(unityPurchasingInterceptPromotionalPurchases)();
 
 }
-// Method Definition Index: 108885
+// Method Definition Index: 108905
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingContinuePromotionalPurchases_m5F6C6F56C404B3BE212558E6AC8DFE65DE3EC95C (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -1155,7 +1155,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingContinue
 	reinterpret_cast<PInvokeFunc>(unityPurchasingContinuePromotionalPurchases)();
 
 }
-// Method Definition Index: 108886
+// Method Definition Index: 108906
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingPresentCodeRedemptionSheet_m6548B57BCBF69AAA76C7D491B77CD77A52FF0F89 (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -1163,7 +1163,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_unityPurchasingPresentC
 	reinterpret_cast<PInvokeFunc>(unityPurchasingPresentCodeRedemptionSheet)();
 
 }
-// Method Definition Index: 108887
+// Method Definition Index: 108907
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_Sk1SetUnityPurchasingCallback_mBA8E5FFD326F7F02CB6E5195A787CFCA5B9A59FF (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, Sk1UnityPurchasingCallback_tEC9C8BA3D2964FE0F1357290A497D94F0C2ABF98* ___0_AsyncCallback, const RuntimeMethod* method) 
 {
 	{
@@ -1174,7 +1174,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_Sk1SetUnityPurchasingCa
 		return;
 	}
 }
-// Method Definition Index: 108888
+// Method Definition Index: 108908
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_SetUnityPurchasingCallback_m219BD679AD861A63ED28739140610DB5DA5463D6 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, UnityPurchasingCallback_t3C1333A45134D9A999AB29AEEBF05883A9A707F3* ___0_AsyncCallback, const RuntimeMethod* method) 
 {
 	{
@@ -1185,7 +1185,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_SetUnityPurchasingCallb
 		return;
 	}
 }
-// Method Definition Index: 108889
+// Method Definition Index: 108909
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* iOSStoreBindings_AppReceipt_mF5EA98F8BD47B15E76CF73B147730899D7ED8167 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1213,7 +1213,7 @@ IL_000e:
 		return L_3;
 	}
 }
-// Method Definition Index: 108890
+// Method Definition Index: 108910
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_DeallocateMemory_mEBD5AACED8199802A7628078CD3396F89CC480E9 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, intptr_t ___0_pointer, const RuntimeMethod* method) 
 {
 	{
@@ -1238,7 +1238,7 @@ IL_0009:
 		return;
 	}
 }
-// Method Definition Index: 108891
+// Method Definition Index: 108911
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* iOSStoreBindings_MarshalAndDeallocate_m212AF39E2C2802569CACC0B7ADB7F57EC604215B (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, intptr_t ___0_ptr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1276,7 +1276,7 @@ IL_000f:
 		return L_3;
 	}
 }
-// Method Definition Index: 108892
+// Method Definition Index: 108912
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool iOSStoreBindings_get_canMakePayments_m28A7429A5777856D788F64097F63BAD019E00C92 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1302,7 +1302,7 @@ IL_000e:
 		return L_2;
 	}
 }
-// Method Definition Index: 108893
+// Method Definition Index: 108913
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_Connect_m33ACEC93479F2203C0D20A74BFE37568A9050868 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1310,7 +1310,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_Connect_m33ACEC93479F22
 		return;
 	}
 }
-// Method Definition Index: 108894
+// Method Definition Index: 108914
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_AddTransactionObserver_mDE4C2E69B7C8FB368B0120240D957E89869FFE6A (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1336,7 +1336,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 108895
+// Method Definition Index: 108915
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_SetApplicationUsername_mB2ADF1020AEE253DB07CCCC8569BF61DECAC17FD (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, String_t* ___0_applicationUsername, const RuntimeMethod* method) 
 {
 	{
@@ -1359,7 +1359,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 108896
+// Method Definition Index: 108916
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_FetchProducts_m5ECD8737AF6F6849004DD88099D6FBD3132605AF (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, String_t* ___0_json, const RuntimeMethod* method) 
 {
 	{
@@ -1387,7 +1387,7 @@ IL_000f:
 		return;
 	}
 }
-// Method Definition Index: 108897
+// Method Definition Index: 108917
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_FetchExistingPurchases_m8163D347D521F7B2E5F0BF0912233A69D5E275EE (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1411,7 +1411,7 @@ IL_0009:
 		return;
 	}
 }
-// Method Definition Index: 108898
+// Method Definition Index: 108918
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_Purchase_mDD137547381A32459D42B5E8274F1F1F27986826 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, String_t* ___0_productJSON, String_t* ___1_developerPayload, const RuntimeMethod* method) 
 {
 	{
@@ -1441,7 +1441,7 @@ IL_0010:
 		return;
 	}
 }
-// Method Definition Index: 108899
+// Method Definition Index: 108919
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_FinishTransaction_mDD77BBC44F32A0E5E508DEA91519F15B8F91C3F6 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, String_t* ___0_productDescription, String_t* ___1_transactionId, const RuntimeMethod* method) 
 {
 	{
@@ -1473,7 +1473,7 @@ IL_0010:
 		return;
 	}
 }
-// Method Definition Index: 108900
+// Method Definition Index: 108920
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool iOSStoreBindings_CheckEntitlement_m20D68F01725E5A4857126EBDD29F93CE0543A64D (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, String_t* ___0_productId, const RuntimeMethod* method) 
 {
 	{
@@ -1498,7 +1498,7 @@ IL_000a:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 108901
+// Method Definition Index: 108921
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_RestoreTransactions_mE4FBAAB6141F2DD5411506DF435828A22947A0AF (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1524,7 +1524,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 108902
+// Method Definition Index: 108922
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_FetchStorePromotionOrder_m4BEBB7E966E4119AFB47A363DE4FD7B4D040AFD2 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1550,7 +1550,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 108903
+// Method Definition Index: 108923
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_SetStorePromotionOrder_mD3F860F21F8035BE068CFAB3AD48DE72102998D4 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, String_t* ___0_json, const RuntimeMethod* method) 
 {
 	{
@@ -1578,7 +1578,7 @@ IL_000f:
 		return;
 	}
 }
-// Method Definition Index: 108904
+// Method Definition Index: 108924
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_FetchStorePromotionVisibility_mCB0C2EC9DDE3D77AC01FA69DB3E2C300F9C48698 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, String_t* ___0_productId, const RuntimeMethod* method) 
 {
 	{
@@ -1606,7 +1606,7 @@ IL_000f:
 		return;
 	}
 }
-// Method Definition Index: 108905
+// Method Definition Index: 108925
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_SetStorePromotionVisibility_m62BF7C1907BC81157CAD75A5E26B1C043DA752D1 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, String_t* ___0_productId, String_t* ___1_visibility, const RuntimeMethod* method) 
 {
 	{
@@ -1636,7 +1636,7 @@ IL_0010:
 		return;
 	}
 }
-// Method Definition Index: 108906
+// Method Definition Index: 108926
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_InterceptPromotionalPurchases_mEBF2EA86F9E9A85F1AD4D78ADABC830A3A32110E (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1662,7 +1662,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 108907
+// Method Definition Index: 108927
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_ContinuePromotionalPurchases_m520F9C789F5A5780007614F110690229CF763E14 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1688,7 +1688,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 108908
+// Method Definition Index: 108928
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_PresentCodeRedemptionSheet_mA36018A743EBDBFF3E91A2806E7A9B5A907C46D2 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1714,7 +1714,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 108909
+// Method Definition Index: 108929
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_Purchase_mC7E21E6F80754BB0A9169BAA577B8307A6800CD1 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, String_t* ___0_productJson, String_t* ___1_optionsJson, StorefrontChangeCallback_tFF0E50758B09B379FFAD47874880E4CEC6AFB570* ___2_callback, const RuntimeMethod* method) 
 {
 	{
@@ -1745,7 +1745,7 @@ IL_0010:
 		return;
 	}
 }
-// Method Definition Index: 108910
+// Method Definition Index: 108930
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_Purchase_mA9D5557593A6E529CD175C3ED1D9D5F365E64E29 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, String_t* ___0_productJson, String_t* ___1_optionsJson, String_t* ___2_impressionId, const RuntimeMethod* method) 
 {
 	{
@@ -1776,7 +1776,7 @@ IL_0010:
 		return;
 	}
 }
-// Method Definition Index: 108911
+// Method Definition Index: 108931
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_RefreshAppReceipt_mB71B723604356E85F2A7FE5A27D4ECA3723BD453 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1802,7 +1802,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 108912
+// Method Definition Index: 108932
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_FetchStorefront_m2B16720EDC824E2130786C9BD8DB6F8DCD134F3C (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1826,7 +1826,7 @@ IL_0009:
 		return;
 	}
 }
-// Method Definition Index: 108913
+// Method Definition Index: 108933
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool iOSStoreBindings_IsSceneFrontmost_m44E084476FFF746EB0D1EB1C25A473740BD7A7D3 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1836,7 +1836,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool iOSStoreBindings_IsSceneFrontmost_m44E08
 		return L_0;
 	}
 }
-// Method Definition Index: 108914
+// Method Definition Index: 108934
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_SetSceneBecameFrontmostCallback_m2B6200C1FBEC75C08DC595F4995EE2C5B1DEA53D (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, SceneBecameFrontmostCallback_t0746EA7E850C8DA37D69AB057888D0ACDC68ED9D* ___0_callback, const RuntimeMethod* method) 
 {
 	{
@@ -1847,7 +1847,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_SetSceneBecameFrontmost
 		return;
 	}
 }
-// Method Definition Index: 108915
+// Method Definition Index: 108935
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* iOSStoreBindings_FetchNativeDeviceInfo_m837A050FCF5DF503DC592F3E8B4687B301C46637 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1931,7 +1931,7 @@ IL_0032:
 		return L_7;
 	}
 }
-// Method Definition Index: 108916
+// Method Definition Index: 108936
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_TransactionObserved_m1D206B8B42C8AD9CB0DDBF2E739EDE15DE4BB5BE (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, String_t* ___0_transactionId, String_t* ___1_productId, String_t* ___2_productJsonRepresentation, double ___3_transactionUnixTime, String_t* ___4_transactionJsonRepresentation, String_t* ___5_signatureJws, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2027,7 +2027,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 108917
+// Method Definition Index: 108937
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* iOSStoreBindings_FetchAdvertisingIdentifier_m8A74C030315BA2E8EF86EBBE50B51EC5FC38F2E3 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2053,7 +2053,7 @@ IL_000a:
 		return L_2;
 	}
 }
-// Method Definition Index: 108918
+// Method Definition Index: 108938
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* iOSStoreBindings_FetchVendorIdentifier_m496259271CE1D16965699E9ECBAE95F285603CE8 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2079,7 +2079,7 @@ IL_000a:
 		return L_2;
 	}
 }
-// Method Definition Index: 108919
+// Method Definition Index: 108939
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_ExternalPurchaseCheckEligibility_m0A8B30E547A33BDAFC886226AB5E38E2AC1074D7 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, ExternalPurchaseCallback_tFD91291B1046ACF14B01058D1143857F58FFA112* ___0_callback, const RuntimeMethod* method) 
 {
 	{
@@ -2090,7 +2090,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_ExternalPurchaseCheckEl
 		return;
 	}
 }
-// Method Definition Index: 108920
+// Method Definition Index: 108940
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_ExternalPurchaseFetchToken_m2F9A08C52BAB623814DD463EE4EE8E39F2A35333 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, String_t* ___0_tokenType, ExternalPurchaseCallback_tFD91291B1046ACF14B01058D1143857F58FFA112* ___1_callback, const RuntimeMethod* method) 
 {
 	{
@@ -2102,7 +2102,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_ExternalPurchaseFetchTo
 		return;
 	}
 }
-// Method Definition Index: 108921
+// Method Definition Index: 108941
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_ExternalPurchaseShowNotice_m24BD508DAAF22718B431334445943D6A644AD21F (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, String_t* ___0_noticeType, ExternalPurchaseCallback_tFD91291B1046ACF14B01058D1143857F58FFA112* ___1_callback, const RuntimeMethod* method) 
 {
 	{
@@ -2114,7 +2114,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_ExternalPurchaseShowNot
 		return;
 	}
 }
-// Method Definition Index: 108922
+// Method Definition Index: 108942
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_ExternalPurchaseFetchStorefront_m6233B1E0096278E124710CCDF1DF8A158D947ED4 (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, ExternalPurchaseCallback_tFD91291B1046ACF14B01058D1143857F58FFA112* ___0_callback, const RuntimeMethod* method) 
 {
 	{
@@ -2125,7 +2125,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings_ExternalPurchaseFetchSt
 		return;
 	}
 }
-// Method Definition Index: 108923
+// Method Definition Index: 108943
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSStoreBindings__ctor_mE32A73607E2E7F2341870734F6EA96375BB760DB (iOSStoreBindings_t6D0B0FA1099D0078AA43F5214A8DFAE1663323B0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;

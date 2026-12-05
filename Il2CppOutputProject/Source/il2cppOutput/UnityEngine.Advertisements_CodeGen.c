@@ -1229,20 +1229,20 @@ static const int32_t s_InvokerIndices[419] =
 };
 static const Il2CppTokenIndexMethodTuple s_reversePInvokeIndices[14] = 
 {
-	{ 0x060000AF, 31,  (void**)&IosShowListener_OnShowFailure_mBADADD183FD03110BBF651DD49FC8368BF475FFD_RuntimeMethod_var, 0 },
-	{ 0x060000B0, 32,  (void**)&IosShowListener_OnShowStart_mEBD5F85F337E03ED4C006C531C0ADBEBDC65270F_RuntimeMethod_var, 0 },
-	{ 0x060000B1, 29,  (void**)&IosShowListener_OnShowClick_m4150FFAE1FC1393598BAF78420CCC604BB7CF0FC_RuntimeMethod_var, 0 },
-	{ 0x060000B2, 30,  (void**)&IosShowListener_OnShowComplete_m18CF99E5FA9F8869CE328EF3974E8363F1E45B6D_RuntimeMethod_var, 0 },
-	{ 0x0600012F, 22,  (void**)&IosBanner_UnityAdsBannerDidShow_m1E1CD25FBFE9813E9187257F8DE88CD90C10BB87_RuntimeMethod_var, 0 },
-	{ 0x06000130, 20,  (void**)&IosBanner_UnityAdsBannerDidHide_mDD60664CF421EA978C64046BA09C232E38006BF5_RuntimeMethod_var, 0 },
-	{ 0x06000131, 18,  (void**)&IosBanner_UnityAdsBannerClick_mD93041F219B259F924F89602F1F84F6B9441FE4E_RuntimeMethod_var, 0 },
-	{ 0x06000132, 19,  (void**)&IosBanner_UnityAdsBannerDidError_m1270383E0FBB9CDE96503BE8E33DD637E6E33D8C_RuntimeMethod_var, 0 },
-	{ 0x06000133, 23,  (void**)&IosBanner_UnityAdsBannerDidUnload_mE832691B5B0F1F8D20A0F90749055D77ED58140C_RuntimeMethod_var, 0 },
-	{ 0x06000134, 21,  (void**)&IosBanner_UnityAdsBannerDidLoad_m378BBF97DEC20D10E0AB908C4347F7F1820F5866_RuntimeMethod_var, 0 },
-	{ 0x06000159, 25,  (void**)&IosInitializationListener_OnInitializationComplete_m987036CB09A7E0640E9C3B275BE8E1B01A0A0186_RuntimeMethod_var, 0 },
-	{ 0x0600015A, 26,  (void**)&IosInitializationListener_OnInitializationFailed_m6C37185590B642798F653A1576FFA04B85C228F9_RuntimeMethod_var, 0 },
-	{ 0x06000169, 28,  (void**)&IosLoadListener_OnLoadSuccess_m7AEC3A51E81BCE60B294464A68D8EBA0A36D0F7E_RuntimeMethod_var, 0 },
-	{ 0x0600016A, 27,  (void**)&IosLoadListener_OnLoadFailure_m5B7DA3DD87D002F12FF5F69079696553E318A421_RuntimeMethod_var, 0 },
+	{ 0x060000AF, 32,  (void**)&IosShowListener_OnShowFailure_mBADADD183FD03110BBF651DD49FC8368BF475FFD_RuntimeMethod_var, 0 },
+	{ 0x060000B0, 33,  (void**)&IosShowListener_OnShowStart_mEBD5F85F337E03ED4C006C531C0ADBEBDC65270F_RuntimeMethod_var, 0 },
+	{ 0x060000B1, 30,  (void**)&IosShowListener_OnShowClick_m4150FFAE1FC1393598BAF78420CCC604BB7CF0FC_RuntimeMethod_var, 0 },
+	{ 0x060000B2, 31,  (void**)&IosShowListener_OnShowComplete_m18CF99E5FA9F8869CE328EF3974E8363F1E45B6D_RuntimeMethod_var, 0 },
+	{ 0x0600012F, 23,  (void**)&IosBanner_UnityAdsBannerDidShow_m1E1CD25FBFE9813E9187257F8DE88CD90C10BB87_RuntimeMethod_var, 0 },
+	{ 0x06000130, 21,  (void**)&IosBanner_UnityAdsBannerDidHide_mDD60664CF421EA978C64046BA09C232E38006BF5_RuntimeMethod_var, 0 },
+	{ 0x06000131, 19,  (void**)&IosBanner_UnityAdsBannerClick_mD93041F219B259F924F89602F1F84F6B9441FE4E_RuntimeMethod_var, 0 },
+	{ 0x06000132, 20,  (void**)&IosBanner_UnityAdsBannerDidError_m1270383E0FBB9CDE96503BE8E33DD637E6E33D8C_RuntimeMethod_var, 0 },
+	{ 0x06000133, 24,  (void**)&IosBanner_UnityAdsBannerDidUnload_mE832691B5B0F1F8D20A0F90749055D77ED58140C_RuntimeMethod_var, 0 },
+	{ 0x06000134, 22,  (void**)&IosBanner_UnityAdsBannerDidLoad_m378BBF97DEC20D10E0AB908C4347F7F1820F5866_RuntimeMethod_var, 0 },
+	{ 0x06000159, 26,  (void**)&IosInitializationListener_OnInitializationComplete_m987036CB09A7E0640E9C3B275BE8E1B01A0A0186_RuntimeMethod_var, 0 },
+	{ 0x0600015A, 27,  (void**)&IosInitializationListener_OnInitializationFailed_m6C37185590B642798F653A1576FFA04B85C228F9_RuntimeMethod_var, 0 },
+	{ 0x06000169, 29,  (void**)&IosLoadListener_OnLoadSuccess_m7AEC3A51E81BCE60B294464A68D8EBA0A36D0F7E_RuntimeMethod_var, 0 },
+	{ 0x0600016A, 28,  (void**)&IosLoadListener_OnLoadFailure_m5B7DA3DD87D002F12FF5F69079696553E318A421_RuntimeMethod_var, 0 },
 };
 static const Il2CppTokenRangePair s_rgctxIndices[2] = 
 {

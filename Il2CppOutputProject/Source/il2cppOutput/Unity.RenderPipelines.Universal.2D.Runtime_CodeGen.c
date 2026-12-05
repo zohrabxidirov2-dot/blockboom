@@ -3083,16 +3083,16 @@ static const int32_t s_InvokerIndices[987] =
 };
 static const Il2CppTokenIndexMethodTuple s_reversePInvokeIndices[10] = 
 {
-	{ 0x060002F3, 52,  (void**)&ShadowUtility_CalculateProjectionInfo_m952E6AB7BDD578374B99ED119819090E81F81067_RuntimeMethod_var, 0 },
-	{ 0x060002F4, 54,  (void**)&ShadowUtility_CalculateVertices_m1087DC5C13D021D10BB58FA9EAD2D99416D2974E_RuntimeMethod_var, 0 },
-	{ 0x060002F5, 53,  (void**)&ShadowUtility_CalculateTriangles_m9D055B9D0E3B41D00713797D5074A7BD42A4D216_RuntimeMethod_var, 0 },
-	{ 0x060002F6, 51,  (void**)&ShadowUtility_CalculateLocalBounds_mCD7AB254F81081483F03BEF504C2B2918777D32D_RuntimeMethod_var, 0 },
-	{ 0x060002F7, 56,  (void**)&ShadowUtility_GenerateInteriorMesh_mBF198238681A38CB0ECED75E112BBEAE45F2B362_RuntimeMethod_var, 0 },
-	{ 0x060002F9, 49,  (void**)&ShadowUtility_CalculateEdgesFromLines_m95B59AC1CE430C8952290FAC5C4DFEAD0EF53008_RuntimeMethod_var, 0 },
-	{ 0x060002FA, 57,  (void**)&ShadowUtility_GetVertexReferenceStats_m1CB3AC1703058D94FF1211F9BA9430600C57B106_RuntimeMethod_var, 0 },
-	{ 0x060002FC, 50,  (void**)&ShadowUtility_CalculateEdgesFromTriangles_m1F08E1F50422891DCB5A4A70D57ABD9F1354CB63_RuntimeMethod_var, 0 },
-	{ 0x060002FD, 58,  (void**)&ShadowUtility_ReverseWindingOrder_m9F8C8065FA5294F22C51C1552E34416B3AED38DE_RuntimeMethod_var, 0 },
-	{ 0x06000300, 55,  (void**)&ShadowUtility_ClipEdges_m104D8B0F86040657D28698C6FEDD40210FC710FB_RuntimeMethod_var, 0 },
+	{ 0x060002F3, 53,  (void**)&ShadowUtility_CalculateProjectionInfo_m952E6AB7BDD578374B99ED119819090E81F81067_RuntimeMethod_var, 0 },
+	{ 0x060002F4, 55,  (void**)&ShadowUtility_CalculateVertices_m1087DC5C13D021D10BB58FA9EAD2D99416D2974E_RuntimeMethod_var, 0 },
+	{ 0x060002F5, 54,  (void**)&ShadowUtility_CalculateTriangles_m9D055B9D0E3B41D00713797D5074A7BD42A4D216_RuntimeMethod_var, 0 },
+	{ 0x060002F6, 52,  (void**)&ShadowUtility_CalculateLocalBounds_mCD7AB254F81081483F03BEF504C2B2918777D32D_RuntimeMethod_var, 0 },
+	{ 0x060002F7, 57,  (void**)&ShadowUtility_GenerateInteriorMesh_mBF198238681A38CB0ECED75E112BBEAE45F2B362_RuntimeMethod_var, 0 },
+	{ 0x060002F9, 50,  (void**)&ShadowUtility_CalculateEdgesFromLines_m95B59AC1CE430C8952290FAC5C4DFEAD0EF53008_RuntimeMethod_var, 0 },
+	{ 0x060002FA, 58,  (void**)&ShadowUtility_GetVertexReferenceStats_m1CB3AC1703058D94FF1211F9BA9430600C57B106_RuntimeMethod_var, 0 },
+	{ 0x060002FC, 51,  (void**)&ShadowUtility_CalculateEdgesFromTriangles_m1F08E1F50422891DCB5A4A70D57ABD9F1354CB63_RuntimeMethod_var, 0 },
+	{ 0x060002FD, 59,  (void**)&ShadowUtility_ReverseWindingOrder_m9F8C8065FA5294F22C51C1552E34416B3AED38DE_RuntimeMethod_var, 0 },
+	{ 0x06000300, 56,  (void**)&ShadowUtility_ClipEdges_m104D8B0F86040657D28698C6FEDD40210FC710FB_RuntimeMethod_var, 0 },
 };
 static const Il2CppTokenRangePair s_rgctxIndices[8] = 
 {

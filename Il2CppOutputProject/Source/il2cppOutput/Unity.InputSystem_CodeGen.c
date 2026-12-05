@@ -19366,7 +19366,7 @@ static const int32_t s_InvokerIndices[5791] =
 };
 static const Il2CppTokenIndexMethodTuple s_reversePInvokeIndices[1] = 
 {
-	{ 0x06000E81, 66,  (void**)&iOSStepCounter_OnDataReceived_m5026961D9D4D64A5930020A91D82DF64E65591C0_RuntimeMethod_var, 0 },
+	{ 0x06000E81, 67,  (void**)&iOSStepCounter_OnDataReceived_m5026961D9D4D64A5930020A91D82DF64E65591C0_RuntimeMethod_var, 0 },
 };
 static const Il2CppTokenRangePair s_rgctxIndices[204] = 
 {

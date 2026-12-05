@@ -224,7 +224,7 @@ const Il2CppCodeGenModule* g_CodeGenModules[101] =
 IL2CPP_EXTERN_C const Il2CppCodeRegistration g_CodeRegistration;
 const Il2CppCodeRegistration g_CodeRegistration = 
 {
-	75,
+	76,
 	g_ReversePInvokeWrapperPointers,
 	135497,
 	g_Il2CppGenericMethodPointers,
@@ -235,7 +235,7 @@ const Il2CppCodeRegistration g_CodeRegistration =
 	g_UnresolvedVirtualMethodPointers,
 	g_UnresolvedInstanceMethodPointers,
 	g_UnresolvedStaticMethodPointers,
-	1135,
+	1136,
 	g_Il2CppInteropData,
 	0,
 	NULL,
